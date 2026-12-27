@@ -1,0 +1,47 @@
+body {
+  background-color: #f4f6fb;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 24px;
+}
+
+h1 {
+  color: #1e3a5f;
+  margin-bottom: 28px;
+}
+
+.forecast-grid {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.day-card {
+  width: 210px;
+  min-height: 220px;
+  background-color: #ffffff;
+  border: 2px solid #5c8db8;
+  border-top: 8px solid #1e3a5f;
+  border-radius: 14px;
+  padding: 18px;
+  box-sizing: border-box;
+}
+
+.day-card h2 {
+  color: #1e3a5f;
+  margin: 6px 0;
+}
+
+.day-card h3 {
+  color: #6c7a89;
+  margin: 4px 0 18px;
+}
+
+.day-card .temp {
+  font-size: 42px;
+  font-weight: bold;
+  color: #2b6cb0;
+  margin: 10px 0;
+}
